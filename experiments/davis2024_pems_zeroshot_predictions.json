@@ -66,7 +66,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 7326.402378930759,
     "abs_error_m_s": 1454.5976210692406
@@ -366,7 +366,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 1693.8562558069934,
     "abs_error_m_s": 7087.143744193007
@@ -666,7 +666,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 4406.056552304151,
     "abs_error_m_s": 4374.943447695849
@@ -966,7 +966,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6286.463174482664,
     "abs_error_m_s": 2494.536825517336
@@ -1266,7 +1266,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6882.908499242577,
     "abs_error_m_s": 1898.091500757423
@@ -1566,7 +1566,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 5127.531128797625,
     "abs_error_m_s": 3653.4688712023753
@@ -1866,7 +1866,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6269.428771234273,
     "abs_error_m_s": 2511.571228765727
@@ -2166,7 +2166,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-200000.pt",
     "head": null,
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6677.201746711277,
     "abs_error_m_s": 2103.7982532887227
@@ -2466,7 +2466,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-400000.pt",
     "head": "david2024_vdet_kj",
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 5466.906688169586,
     "abs_error_m_s": 3314.0933118304138
@@ -2766,7 +2766,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-400000.pt",
     "head": "david2024_vdet_kj",
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6322.7284539026205,
     "abs_error_m_s": 2458.2715460973795
@@ -3066,7 +3066,7 @@
     "dataset": "pems_crystal",
     "checkpoint": "model.ckpt-400000.pt",
     "head": "david2024_vdet_kj",
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 5636.965798556458,
     "abs_error_m_s": 3144.034201443542
@@ -3366,7 +3366,7 @@
     "dataset": "pems_cluster_n1",
     "checkpoint": "model.ckpt-400000.pt",
     "head": "david2024_vdet_kj",
-    "system": "DAI-1",
+    "system": "DAP-1",
     "ground_truth_m_s": 8781.0,
     "predicted_m_s": 6762.489526085479,
     "abs_error_m_s": 2018.5104739145208

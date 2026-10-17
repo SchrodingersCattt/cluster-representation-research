@@ -1071,7 +1071,7 @@
     "is_ood": false
   },
   {
-    "material": "DAI-1",
+    "material": "DAP-1",
     "exp_m_s": 8781.0,
     "predictions": {
       "fold0": {

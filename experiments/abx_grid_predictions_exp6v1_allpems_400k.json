@@ -49,7 +49,7 @@
       "x_formula": "ClO4",
       "is_known": true,
       "known_materials": [
-        "DAI-1"
+        "DAP-1"
       ],
       "pred_vdet": 8723.291681524184,
       "status": "ok"
