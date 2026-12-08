@@ -70,6 +70,11 @@ Full training additionally requires:
 - the pretrained backbone (`pretrained_models/deepems-lam.pt`)
 - Davis2024 DeepMD training systems reconstructed from Davis et al. (2024)
 - the training configs in `experiments/training_configs/`
+- for the `exp7b` (MT-FT-aux) configs only, the `00_data_prep/molecule_systems/`
+  systems they reference (`../00_data_prep/molecule_systems/HACKAB`,
+  `HACKEF`, ...). `prep_molecule_npy.py` rebuilds them with RDKit from
+  `00_data_prep/filtered_index.json`, which is derived from the Davis2024
+  supplementary information and is not shipped in this repository
 
 The Davis2024 raw dataset is not redistributed here; see the Data Availability notes.
 

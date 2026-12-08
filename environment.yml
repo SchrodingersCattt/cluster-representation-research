@@ -14,6 +14,9 @@ dependencies:
   - ase
   - pymatgen
   - gemmi
+  # RDKit builds the Davis2024 molecule systems used by the exp7b auxiliary
+  # head (experiments/00_data_prep/prep_molecule_npy.py).
+  - rdkit
   - plotly
   - kaleido
   - pikepdf

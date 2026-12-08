@@ -25,7 +25,8 @@ See [MANIFEST.md](MANIFEST.md) for experiment code ↔ manuscript name mapping.
 ## Environment
 
 Requires: `deepmd-kit >= 3.0`, `MolCrysKit`, `ASE`, `pymatgen`, `numpy`,
-`matplotlib`, `scikit-learn`.
+`matplotlib`, `scikit-learn`, and RDKit for the Davis2024 molecule systems that
+the `exp7b` auxiliary head trains on.
 
 ## Critical: MolCrysKit Cluster Pipeline
 
@@ -102,6 +103,7 @@ pred = model.eval(coords=coords, atom_types=atom_types_for_model, cells=None)
 | File | Purpose |
 |------|---------|
 | `experiments/00_data_prep/prep_pems_npy.py` | Cluster build pipeline |
+| `experiments/00_data_prep/prep_molecule_npy.py` | Davis2024 molecule systems for the `exp7b` auxiliary head (needs RDKit and `00_data_prep/filtered_index.json`) |
 | `experiments/infer_pems.py` | Unified inference (IND CV, OOD, UQ) |
 | `experiments/cross_infer_rep.py` | Cluster vs crystal MAE |
 | `experiments/predict_abx_grid.py` | ABX combinatorial grid |
