@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Run the David 2024 experiment preparation pipeline in order.
+Run the Davis 2024 experiment preparation pipeline in order.
 
 Steps:
 1. [`inspect_dataset_and_models.py`](experiments/00_data_prep/inspect_dataset_and_models.py)
@@ -57,7 +57,7 @@ def main() -> None:
         script_path = ROOT / script_name
         print(f"\n===== Running {script_path.name} =====")
         runpy.run_path(str(script_path), run_name="__main__")
-    print("\nAll David 2024 preparation steps completed.")
+    print("\nAll Davis 2024 preparation steps completed.")
 
 
 if __name__ == "__main__":

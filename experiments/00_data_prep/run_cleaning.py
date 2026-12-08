@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-David2024 dataset cleaning pipeline (v2).
+Davis2024 dataset cleaning pipeline (v2).
 
 Steps:
 1. Load NPZ + filtered_index
@@ -180,7 +180,7 @@ def main() -> None:
 
     # ── Write statistics report ──
     report_lines = [
-        "# David2024 Dataset Cleaning Report (v2)",
+        "# Davis2024 Dataset Cleaning Report (v2)",
         "",
         "## Summary",
         "",

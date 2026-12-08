@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute David2024-trained zero-shot predictions on PEMs without touching shared outputs."""
+"""Recompute Davis2024-trained zero-shot predictions on PEMs without touching shared outputs."""
 from __future__ import annotations
 
 import json

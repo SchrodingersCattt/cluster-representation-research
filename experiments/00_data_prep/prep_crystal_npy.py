@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Convert filtered David 2024 crystal structures into DeepMD `deepmd/npy` systems.
+Convert filtered Davis 2024 crystal structures into DeepMD `deepmd/npy` systems.
 
 Input:
 - [`data/davis2024/energetic_crystals_dataset/energetic_crystals.npz`](data/davis2024/energetic_crystals_dataset/energetic_crystals.npz)

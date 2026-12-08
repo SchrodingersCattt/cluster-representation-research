@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Inference + parity plot for David2024 experiments.
+Inference + parity plot for Davis2024 experiments.
 
 Uses DeepProperty API to run inference on validation systems, then plots
 predicted vs ground-truth detonation velocity with MAE/RMSE annotations.
@@ -312,7 +312,7 @@ def make_parity_plot(results: dict, out_path: Path) -> None:
         row, col = divmod(idx, ncols)
         axes[row][col].set_visible(False)
 
-    fig.suptitle("David2024 parity evaluation", y=0.995)
+    fig.suptitle("Davis2024 parity evaluation", y=0.995)
     fig.tight_layout(rect=[0, 0, 1, 0.97])
     save_png_pdf(fig, out_path, dpi=300)
     print(f"Saved parity plot to {out_path}")

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Convert filtered David 2024 SMILES into isolated-molecule DeepMD `deepmd/npy` systems.
+Convert filtered Davis 2024 SMILES into isolated-molecule DeepMD `deepmd/npy` systems.
 
 Input:
 - [`experiments/00_data_prep/filtered_index.json`](experiments/00_data_prep/filtered_index.json)

@@ -67,8 +67,8 @@ PREFERRED_PROP_HEADS = (
 
 HEAD_LABELS = {
     "pems_vdet_kj": "PEMs vdet (kJ)",
-    "david2024_vdet_kj": "David2024 vdet (kJ)",  # historical head name; "Davis" is correct
-    "david2024_vdet_exp": "David2024 vdet (exp)",  # historical head name; "Davis" is correct
+    "david2024_vdet_kj": "Davis2024 vdet (kJ)",  # key is the historical checkpoint head name
+    "david2024_vdet_exp": "Davis2024 vdet (exp)",  # key is the historical checkpoint head name
 }
 
 SINGLE_TASK_LABEL = "single-task property"
@@ -308,7 +308,7 @@ def main() -> None:
         row, col = divmod(idx, ncols)
         axes[row][col].set_visible(False)
 
-    fig.suptitle("David2024 training curves", y=0.995)
+    fig.suptitle("Davis2024 training curves", y=0.995)
     fig.tight_layout(rect=[0, 0, 1, 0.97])
     out_path = ROOT / "training_curves.png"
     save_png_pdf(fig, out_path, dpi=300)
