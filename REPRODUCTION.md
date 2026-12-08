@@ -40,7 +40,7 @@ rounded references. The manuscript text quotes the same MAE after rounding.
 - Inputs: `data/abx4/cifs/` for PEP, MPEP, and HPEP; five MT-FT checkpoints `experiments/exp7a_fold{0,1,2,3,4}/model.ckpt-400000.pt` (not in git).
 - Output: `experiments/ablation_full_eval_summary.json` → `families.exp7a.OOD_new`
 - Expected: `mae_m_s` = 92.20011206741037, printed as 92. Per material, `pred` / `ae`: PEP 8870.843948273841 / 219.1560517261587, MPEP 8698.45701997022 / 30.542980029780665, HPEP 8790.901304446292 / 26.90130444629176. The manuscript rounds the predictions to 8871, 8699, and 8791 and the absolute errors to 219, 30, and 27.
-- Missing for tier 2–3: the five `exp7a` checkpoints, the DeepMD `.npy` systems under `experiments/00_data_prep/pems_cluster_n{1,2,3}_systems/`, and for tier 3 the backbone `pretrained_models/deepems-lam.pt`. The data-availability URL in `README.md` is still a placeholder.
+- Missing for tier 2–3: the five `exp7a` checkpoints, the DeepMD `.npy` systems under `experiments/00_data_prep/pems_cluster_n{1,2,3}_systems/`, and for tier 3 the backbone `pretrained_models/deepems-lam.pt`. All of these are in the data-availability archive linked from `README.md` (<https://doi.org/10.6084/m9.figshare.32967614>).
 
 ### Template-built ABX4 MAE, 91 m/s
 

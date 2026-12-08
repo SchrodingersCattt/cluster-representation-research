@@ -31,12 +31,12 @@ complete mapping between these codes and the names used in the manuscript**
 
 ### Naming: `davis2024` and `pems`
 
-- The directory `experiments/` refers to the Davis et al. (2024)
-  energetic crystal dataset. The codebase historically used the misspelling
-  `david2024`; this has been corrected to `davis2024` in this release. However,
-  **model head names embedded in checkpoint files** (e.g., `david2024_vdet_kj`)
-  retain the historical spelling and cannot be renamed without retraining.
-  These are annotated with comments in the source code.
+- The `davis2024` label refers to the Davis et al. (2024) energetic crystal
+  dataset used for the auxiliary multi-task head. The codebase historically used
+  the misspelling `david2024`; this has been corrected to `davis2024` in this
+  release. However, **model head names embedded in checkpoint files** (e.g.,
+  `david2024_vdet_kj`) retain the historical spelling and cannot be renamed
+  without retraining. These are annotated with comments in the source code.
 
 - `mix.csv` and the `pems_*` prefix both refer to the same MIX (multi-ionic
   crystalline) dataset. The `pems_` prefix is a historical artifact used
@@ -53,12 +53,19 @@ do not need to read it to use this code.
 
 ## Data Availability
 
-Training data (DeepMD-kit npy format), pretrained backbone, and all fine-tuned
-model checkpoints are available at:
+Training data (DeepMD-kit npy format), the pretrained backbone, and all
+fine-tuned model checkpoints are archived on Figshare:
 
-> **[TODO: Insert HuggingFace/Figshare URL]**
+> **Data availability archive:** <https://doi.org/10.6084/m9.figshare.32967614>
+> (*DPA property finetuning for multi-ionic integrated explosive*; one file,
+> `cluster-representation-data.zip`, 4.0 GB)
 
-See the Data Availability repository's `MANIFEST.md` for contents.
+The archive holds `training_data/` (DeepMD-kit npy systems), `pretrained_models/`
+(the `deepems-lam.pt` backbone), `finetuned_models/` (one final checkpoint plus
+the `input.json` of every run) and `training_configs/`. Its `MANIFEST.md` maps
+the experiment codes to the manuscript names, and
+[`README_RELEASE.md`](README_RELEASE.md) says where each directory belongs after
+unpacking.
 
 The DPA-3.2-5M pretrained model is available at:
 [AISSquare](https://www.aissquare.com/models/detail?pageType=models&name=DPA-3.2-5M&id=392).
@@ -146,9 +153,14 @@ python plot_fig5.py               # Figure 5: OOD predictions + synthesis
 ```
 .
 ├── README.md
+├── README_RELEASE.md              # Release tiers and external assets
 ├── AGENTS.md                      # AI agent guidance document
 ├── MANIFEST.md                    # Experiment code mapping
 ├── REPRODUCTION.md                # Manuscript number → command and value
+├── pyproject.toml                 # uv environment for the figure/viewer tiers
+├── environment.yml                # DeepMD-kit + MolCrysKit conda recipe
+├── scripts/
+│   └── check_release_assets.py    # Asset completeness check
 ├── data/pems/
 │   ├── mix.csv                    # 39 materials (ground truth)
 │   ├── pems.csv                   # compatibility alias
@@ -181,5 +193,15 @@ MIT License. See [LICENSE](LICENSE) for details.
 If you use this code or data, please cite:
 
 ```bibtex
-todo
+@article{guo2026stoichiometric,
+  title   = {Stoichiometric cluster learning for few-shot property prediction of
+             multi-ionic integrated energetic materials},
+  author  = {Guo, Ming-Yu and Zou, Wei-Jia and Shang, Yu and Zhang, Wei-Xiong},
+  journal = {arXiv preprint arXiv:2607.23208},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2607.23208}
+}
 ```
+
+The archived training data, backbone, and checkpoints have their own DOI:
+<https://doi.org/10.6084/m9.figshare.32967614>.

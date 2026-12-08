@@ -453,7 +453,8 @@ def plot_m1_destructive(results: dict, output_dir: Path) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Template invariance -- placeholder (real implementation lands in S8).
+# Template invariance: M5b was folded into M1 in 2026-04 as the
+# ``template_dap4`` perturbation (see ``mechanism/perturbations.py``).
 # ---------------------------------------------------------------------------
 
 def plot_m1_template(results: dict, output_dir: Path) -> None:

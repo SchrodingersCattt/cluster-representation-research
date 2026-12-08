@@ -30,8 +30,8 @@ N_FOLDS = 5
 
 PREFERRED_HEADS = (
     "pems_vdet_kj",
-    "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
-    "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis",
+    "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
+    "david2024_vdet_exp",  # historical head name; correct surname is "Davis"
 )
 
 TRAIN_COLOR = CANONICAL_TRAIN_COLOR

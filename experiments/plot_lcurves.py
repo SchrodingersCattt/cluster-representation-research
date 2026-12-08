@@ -61,14 +61,14 @@ EXP_DIRS: dict[str, tuple[str, str]] = {
 
 PREFERRED_PROP_HEADS = (
     "pems_vdet_kj",
-    "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
-    "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis",
+    "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
+    "david2024_vdet_exp",  # historical head name; correct surname is "Davis"
 )
 
 HEAD_LABELS = {
     "pems_vdet_kj": "PEMs vdet (kJ)",
-    "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis": "David2024 vdet (kJ)",
-    "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis": "David2024 vdet (exp)",
+    "david2024_vdet_kj": "David2024 vdet (kJ)",  # historical head name; "Davis" is correct
+    "david2024_vdet_exp": "David2024 vdet (exp)",  # historical head name; "Davis" is correct
 }
 
 SINGLE_TASK_LABEL = "single-task property"

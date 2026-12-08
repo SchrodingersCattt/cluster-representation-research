@@ -75,40 +75,40 @@ EXP_CONFIG: dict[str, dict] = {
         "exp_dir": "exp4a_multitask_deepems",
         "val_sys_type": "crystal_systems",
         "split_key": "shared_85_15",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
     },
     "exp4a_multitask_deepems_exp": {
         "exp_dir": "exp4a_multitask_deepems",
         "val_sys_type": "exp_val_systems",
         "split_key": "theory_to_experiment",
-        "head": "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_exp",  # historical head name; correct surname is "Davis"
     },
     # --- Multi-task: exp4b (2 heads) ---
     "exp4b_multitask_deepems_kj": {
         "exp_dir": "exp4b_multitask_deepems",
         "val_sys_type": "crystal_systems",
         "split_key": "shared_85_15",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
     },
     # --- Multi-task: exp4c (3 heads, molecule) ---
     "exp4c_multitask_deepems_mol_kj": {
         "exp_dir": "exp4c_multitask_deepems_mol",
         "val_sys_type": "molecule_systems",
         "split_key": "shared_85_15",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
     },
     "exp4c_multitask_deepems_mol_exp": {
         "exp_dir": "exp4c_multitask_deepems_mol",
         "val_sys_type": "exp_val_systems",
         "split_key": "theory_to_experiment",
-        "head": "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_exp",  # historical head name; correct surname is "Davis"
     },
     # --- Multi-task: exp4d (2 heads, molecule) ---
     "exp4d_multitask_deepems_mol_kj": {
         "exp_dir": "exp4d_multitask_deepems_mol",
         "val_sys_type": "molecule_systems",
         "split_key": "shared_85_15",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
     },
 }
 
@@ -128,8 +128,8 @@ EXP_LABELS = {
 
 HEAD_LABELS = {
     None: "single-task property",
-    "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
-    "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis": "david2024_vdet_exp"  # Historical name in checkpoint; correct spelling is "Davis",
+    "david2024_vdet_kj": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
+    "david2024_vdet_exp": "david2024_vdet_exp",  # historical head name; correct surname is "Davis"
 }
 
 VAL_SYS_LABELS = {
@@ -183,7 +183,9 @@ def run_inference(
         List of deepmd/npy system directories.
     head : str or None
         For multi-task models, the name of the head to use (e.g.
-        ``"david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis"``).  ``None`` for single-task models.
+        ``"david2024_vdet_kj"``).  ``None`` for single-task models.  The
+        ``david2024`` spelling is historical: it is embedded in the checkpoint
+        head names and cannot be renamed without retraining.
 
     Returns
     -------

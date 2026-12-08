@@ -42,7 +42,8 @@ Inference requires large external assets that are not meant to be stored in Git:
 - DeepMD-kit `.npy` systems under `experiments/00_data_prep/pems_cluster_*_systems/`
 - optional crystal-system `.npy` directories for periodic controls
 
-Expected placement after unpacking the data-availability archive:
+Expected placement after unpacking the data-availability archive
+(<https://doi.org/10.6084/m9.figshare.32967614>):
 
 ```text
 experiments/exp6v1_allpems/model.ckpt-400000.pt

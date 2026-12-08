@@ -61,7 +61,7 @@ BASELINES: list[dict[str, Any]] = [
         "label": "CHNO+DFT+experiment transfer",
         "exp_dir": ROOT / "exp4c_multitask_deepems_mol",
         "checkpoint": "model.ckpt-400000.pt",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
         "configuration": "DeepEMs-LAM, CHNO labels + DFT + experimental-property head",
     },
     {
@@ -70,7 +70,7 @@ BASELINES: list[dict[str, Any]] = [
         "label": "CHNO+DFT transfer",
         "exp_dir": ROOT / "exp4d_multitask_deepems_mol",
         "checkpoint": "model.ckpt-400000.pt",
-        "head": "david2024_vdet_kj"  # Historical name in checkpoint; correct spelling is "Davis",
+        "head": "david2024_vdet_kj",  # historical head name; correct surname is "Davis"
         "configuration": "DeepEMs-LAM, CHNO labels + DFT",
     },
 ]
