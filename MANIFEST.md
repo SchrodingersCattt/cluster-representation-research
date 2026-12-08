@@ -64,6 +64,13 @@ used in the manuscript.
 | `M4a` | Embedding compactness | UMAP + family clustering of descriptors |
 | `M4b` | Site-resolved atomic embedding | Per-atom embedding ANOVA by A/B/X site |
 | `M5a` | Embedding stability | Training step convergence of embeddings |
+| `M6` | — (no manuscript number) | Early-stop checkpoint diagnostics: accuracy, probes, descriptor drift and OOD stress over checkpoint steps |
+
+`M6` is reachable through `run_mechanism_analysis.py --experiments m6` and
+writes its own `early_stop/` directory (`early_stop_metrics.json`,
+`early_stop_summary.json`, `early_stop_interpretation.md`) instead of a
+`mechanism_results/mechanism_m*_results.json` file. It is not cited in the
+manuscript, and no result file for it is part of this release.
 
 ---
 

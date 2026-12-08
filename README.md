@@ -6,7 +6,7 @@
 | Directory | Contents |
 |-----------|----------|
 | `experiments/` | Core inference, data preparation, and mechanism analysis scripts |
-| `experiments/mechanism/` | Mechanism analysis subpackage (M0–M5a probes) |
+| `experiments/mechanism/` | Mechanism analysis subpackage (M0–M5a probes, plus the code-only M6 early-stop diagnostics) |
 | `experiments/00_data_prep/` | Data preparation pipeline + cleaned CIFs + CV splits |
 | `experiments/*.json` | Pre-computed result files consumed by figure scripts |
 | `src/` | Reusable release modules, including `crystal_viewer` and visualization utilities |
@@ -136,7 +136,7 @@ cd experiments
 python infer_pems.py cv           # 5-fold cross-validation
 python infer_pems.py ood          # OOD ensemble predictions
 python predict_abx_grid.py       # ABX combinatorial grid
-python run_mechanism_analysis.py  # Mechanism probes (M0–M5a)
+python run_mechanism_analysis.py  # Mechanism probes (M0–M5a; `--experiments m6` for early-stop)
 ```
 
 ### 4. Figures
@@ -173,7 +173,7 @@ python plot_fig5.py               # Figure 5: OOD predictions + synthesis
 │   ├── infer_pems.py              # Unified PEMs inference
 │   ├── predict_abx_grid.py        # ABX combinatorial grid
 │   ├── run_mechanism_analysis.py   # Mechanism analysis dispatcher
-│   ├── mechanism/                  # M0–M5a analysis modules
+│   ├── mechanism/                  # M0–M6 analysis modules
 │   ├── 00_data_prep/               # Data pipeline + cleaned CIFs
 │   ├── paper_plot_style.py         # Publication figure style
 │   └── *.json                      # Pre-computed results
